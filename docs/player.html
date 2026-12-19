@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="referrer"
+    content="strict-origin-when-cross-origin"
+  >
+
+  <title>Shorts Island Player</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body,
+    #player,
+    #player iframe {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      border: none;
+      background: #000;
+      overflow: hidden;
+    }
+
+    #error {
+      color: #ddd;
+      padding: 20px;
+      font: 14px system-ui;
+    }
+
+    #error:empty {
+      display: none;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div id="player"></div>
+
+  <div id="error"></div>
+
+  <script src="player.js"></script>
+
+  <script src="https://www.youtube.com/iframe_api"></script>
+
+</body>
+</html>
